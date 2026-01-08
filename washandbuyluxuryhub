@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wash & Buy Luxury Hub</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <div class="logo">
+      <div class="logo-box">LOGO</div>
+      <div>
+        <h1>Wash & Buy Luxury Hub</h1>
+        <small>RC 8866797</small>
+      </div>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>Luxury Care for Your Garments</h2>
+    <p>Premium laundry, dry cleaning, alterations & janitorial services</p>
+    <a href="#contact" class="btn">Book a Service</a>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    <h2>About Us</h2>
+    <p>
+      Wash & Buy Luxury Hub is a modern laundry and lifestyle service brand
+      committed to delivering premium garment care, professional cleaning,
+      and customer-focused service excellence in Lagos, Nigeria.
+    </p>
+  </div>
+</section>
+
+<section id="services" class="section gray">
+  <div class="container">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+      <div class="card">Luxury Laundry</div>
+      <div class="card">Dry Cleaning</div>
+      <div class="card">Ironing & Folding</div>
+      <div class="card">Alterations & Tailoring</div>
+      <div class="card">Janitorial Services</div>
+      <div class="card">Pickup & Delivery</div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="section">
+  <div class="container">
+    <h2>Our Work</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c" />
+      <img src="https://images.unsplash.com/photo-1604335399105-a0c585fd81a1" />
+      <img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6" />
+      <img src="https://images.unsplash.com/photo-1581579185169-6c1c0d70e5b2" />
+      <img src="https://images.unsplash.com/photo-1598515213692-5f252a756df1" />
+      <img src="https://images.unsplash.com/photo-1581091870627-3d6b20f2e56f" />
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section gray">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <div class="contact-box">
+      <p><strong>Phone:</strong> +234 706 837 3747</p>
+      <p><strong>Email:</strong> washandbuyluxuryhub@gmail.com</p>
+      <p>
+        <strong>Facebook:</strong>
+        <a href="https://www.facebook.com/WashandBuyLuxuryHub" target="_blank">
+          Wash & Buy Luxury Hub
+        </a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Wash & Buy Luxury Hub | RC 8866797</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  color: #1c1c1c;
+  background: #ffffff;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.header {
+  background: #0a2a66;
+  color: #fff;
+  padding: 15px 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.logo-box {
+  width: 60px;
+  height: 60px;
+  background: #d4af37;
+  color: #0a2a66;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero {
+  height: 80vh;
+  background: linear-gradient(rgba(10,42,102,0.7), rgba(10,42,102,0.7)),
+    url("https://images.unsplash.com/photo-1581578731548-c64695cc6952");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content {
+  width: 100%;
+  color: #fff;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.btn {
+  background: #d4af37;
+  padding: 12px 30px;
+  color: #0a2a66;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 30px;
+}
+
+.section {
+  padding: 70px 0;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 20px;
+  color: #0a2a66;
+}
+
+.gray {
+  background: #f5f7fb;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.card {
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  font-weight: 600;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 15px;
+  height: 250px;
+  object-fit: cover;
+}
+
+.contact-box p {
+  margin: 10px 0;
+}
+
+footer {
+  background: #0a2a66;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+// Smooth scrolling
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener("click", function(e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute("href"))
+      .scrollIntoView({ behavior: "smooth" });
+  });
+});
